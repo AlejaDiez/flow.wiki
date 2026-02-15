@@ -40,4 +40,3 @@
 * [Architecture](Architecture)
 * [Grammar (EBNF)](Grammar)
 * [AST Structure](AST-Structure)
-* [Error Handling](Error-Handling)
