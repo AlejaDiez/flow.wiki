@@ -1,8 +1,9 @@
 # Welcome to the Flow Wiki
 
+![Version](https://img.shields.io/badge/version-0.0.0--dev-blue) ![License](https://img.shields.io/badge/license-GPL# 3.0-orange)
+
 **Flow** is a statically typed, compiled programming language developed to explore compiler design, parsing techniques, and code generation.
 
-🚧 **Project Status**: _Active Development / Pre-Alpha This compiler is currently a Work in Progress. Syntax and features are subject to change._
 
 ## ⚡ At a Glance
 
@@ -31,19 +32,30 @@ fun printFibonacci(lim: int): void {
 
 ## 📚 Documentation Index
 
-1. Getting Started
-2. Language Syntax
-3. Internals
+This wiki serves as both the user manual and the developer documentation for the compiler internals.
 
-## ✅ Current Features
+### 🚀 Getting Started
 
-- [x] Basic Arithmetic Expressions (+, -, \*, /, %, \*\*)
-- [x] Var and Const Declarations
-- [x] Basic Types (int, bool)
-- [x] Basic Comparision Expressions (==, !=, <, >, <=, >=)
-- [x] Basic Logical Expressions (&&, ||, !)
-- [x] Control Flow (if, match, loop)
-- [x] Functions
+* **[Installation](Installation):** How to build the compiler from source.
+* **[Compiler CLI](Compiler-CLI):** Usage of the command-line tool (flags, options).
+* **[Roadmap](Roadmap):** Current status and future features.
+
+### 📖 Language Reference
+
+* **[Variables](Variables) & [Data Types](Data-Types):** Strong static typing, mutability rules, and primitive memory layout.
+* **[Operators](Operators):** Arithmetic, logical, and bitwise operations including precedence rules.
+* **[Comments](Comments):** Syntax for comments and documentation blocks.
+* **[Control Flow](Control-Flow):** Conditionals, pattern matching, and iteration loops.
+* **[Functions](Functions):** Function signatures, parameter passing conventions, return types, and scope.
+* **[Objects](Objects):** Struct definitions, associated methods, memory alignment, and composition/inheritance.
+* **[Concurrency](Concurrency):** Thread management, synchronization primitives, and async execution models.
+* **[Libraries & Imports](Libraries-and-Imports) & [Standard Libraries](Standard-Libraries):** Module system organization, import syntax, and core API documentation.
+
+### ⚙️ Compiler Internals
+
+* **[Architecture](Architecture):** The pipeline from Source -> Lexer -> Parser -> AST -> CodeGen.
+* **[Grammar (EBNF)](Grammar):** The formal definition of the language syntax.
+* **[AST Structure](AST-Structure):** How the Abstract Syntax Tree is organized.
 
 ## 🤝 Contributing
 
