@@ -11,8 +11,6 @@ Here is what **Flow** looks like:
 ```flow
 # Example: Fibonacci Sequence
 fun printFibonacci(lim: int): void {
-    var num: int;
-
     fun fibonacci(n: int): int {
         if (n > 2) 
             return fibonacci(n - 1) + fibonacci(n - 2);
