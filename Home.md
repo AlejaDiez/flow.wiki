@@ -10,19 +10,23 @@ Here is what **Flow** looks like:
 
 ```flow
 # Example: Fibonacci Sequence
-fun main() {
-    var a: int = 0;
-    var b: int = 1;
-    var count: int = 0;
+fun printFibonacci(lim: int): void {
+    var num: int;
 
-    loop (count < 10) {
-        print(a);
+    fun fibonacci(n: int): int {
+        if (n > 2) 
+            return fibonacci(n - 1) + fibonacci(n - 2);
+        else {
+            match (n) {
+                2: return 1;
+                1: return 1;
+                0: return 0;
+            }
+        }
+    }
 
-        var temp: int = a + b;
-
-        a = b;
-        b = temp;
-        count += 1;
+    loop (var i: int = 0; i <= lim; i += 1) {
+        print(fibonacci(i));
     }
 }
 ```
@@ -35,13 +39,13 @@ fun main() {
 
 ## ✅ Current Features
 
-- [x] Basic Arithmetic Expressions (+, -, \*, /, //, %, \*\*)
-- [x] Var Declarations
+- [x] Basic Arithmetic Expressions (+, -, \*, /, %, \*\*)
+- [x] Var and Const Declarations
 - [x] Basic Types (int, bool)
 - [x] Basic Comparision Expressions (==, !=, <, >, <=, >=)
 - [x] Basic Logical Expressions (&&, ||, !)
-- [ ] Control Flow (if, match, loop)
-- [ ] Functions
+- [x] Control Flow (if, match, loop)
+- [x] Functions
 
 ## 🤝 Contributing
 
